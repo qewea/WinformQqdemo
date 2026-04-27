@@ -1,0 +1,6 @@
+F:\Users\Desktop\WinForm\6665555\qqdest\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\QQLoginDemo.Form1.resources
+F:\Users\Desktop\WinForm\6665555\qqdest\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\WinFormsApp2.csproj.GenerateResource.cache
+F:\Users\Desktop\WinForm\6665555\qqdest\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\WinFormsApp2.GeneratedMSBuildEditorConfig.editorconfig
+F:\Users\Desktop\WinForm\6665555\qqdest\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\WinFormsApp2.AssemblyInfoInputs.cache
+F:\Users\Desktop\WinForm\6665555\qqdest\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\WinFormsApp2.AssemblyInfo.cs
+F:\Users\Desktop\WinForm\6665555\qqdest\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\WinFormsApp2.csproj.CoreCompileInputs.cache

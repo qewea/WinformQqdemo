@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "qqDest", "WinFormsApp1\qqDest.csproj", "{7366A078-1308-487A-874B-8A40281ABCAF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7366A078-1308-487A-874B-8A40281ABCAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7366A078-1308-487A-874B-8A40281ABCAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7366A078-1308-487A-874B-8A40281ABCAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7366A078-1308-487A-874B-8A40281ABCAF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {64A5D122-7F40-429D-9B97-85EACF2862A6}
+	EndGlobalSection
+EndGlobal

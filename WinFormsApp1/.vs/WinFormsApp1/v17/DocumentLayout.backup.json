@@ -1,0 +1,461 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\utils\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\utils\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\utils\\socketserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\utils\\socketserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\utils\\socketclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\utils\\socketclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\winformsapp1\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\utils\\userutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\utils\\userutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\utils\\phoneutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\utils\\phoneutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\serviceimple\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\serviceimple\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\serviceimple\\userdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\serviceimple\\userdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\service\\iuserdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\service\\iuserdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\resources\\\u6CE8\u518C\u65E5\u5FD7.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\resources\\\u6CE8\u518C\u65E5\u5FD7.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\enitity\\userdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\enitity\\userdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\enitity\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\enitity\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\winformsapp1\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\winformsapp1\\frmregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\frmregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\frmregister.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\frmregister.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\frmregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\frmregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\frmmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\qqdest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\qqdest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\frmregister.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\frmregister.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\resource1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\resource1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|f:\\users\\desktop\\winform\\6665555\\qqdest\\winformsapp1\\winformsapp1\\resources\\cs2_\u53CD\u6050\u7CBE\u82F12_csgo\u6E38\u620F\u56FE\u6807logo_\u7231\u7ED9\u7F51_aigei_com_64x64.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{7366A078-1308-487A-874B-8A40281ABCAF}|WinFormsApp1\\qqDest.csproj|solutionrelative:winformsapp1\\resources\\cs2_\u53CD\u6050\u7CBE\u82F12_csgo\u6E38\u620F\u56FE\u6807logo_\u7231\u7ED9\u7F51_aigei_com_64x64.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\winformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:winformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Program.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Program.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Program.cs",
+              "RelativeToolTip": "WinFormsApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:21:51.565Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SocketClient.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\utils\\SocketClient.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\utils\\SocketClient.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\utils\\SocketClient.cs",
+              "RelativeToolTip": "WinFormsApp1\\utils\\SocketClient.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAmwHgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T13:45:32.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SocketServer.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\utils\\SocketServer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\utils\\SocketServer.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\utils\\SocketServer.cs",
+              "RelativeToolTip": "WinFormsApp1\\utils\\SocketServer.cs",
+              "ViewState": "AgIAAIwBAAAAAAAAAAAwwJwBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:42:57.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserUtils.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\utils\\UserUtils.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\utils\\UserUtils.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\utils\\UserUtils.cs",
+              "RelativeToolTip": "WinFormsApp1\\utils\\UserUtils.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T16:45:19.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\ServiceImple\\UserService.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\ServiceImple\\UserService.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\ServiceImple\\UserService.cs",
+              "RelativeToolTip": "WinFormsApp1\\ServiceImple\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T08:26:36.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserDBService.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\ServiceImple\\UserDBService.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\ServiceImple\\UserDBService.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\ServiceImple\\UserDBService.cs",
+              "RelativeToolTip": "WinFormsApp1\\ServiceImple\\UserDBService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T16:53:50.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmMain.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\FrmMain.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmMain.cs [Design]",
+              "RelativeToolTip": "WinFormsApp1\\FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:05:29.123Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmMain.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\FrmMain.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmMain.cs",
+              "RelativeToolTip": "WinFormsApp1\\FrmMain.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAAAAAGwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T06:48:57.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Log.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\utils\\Log.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\utils\\Log.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\utils\\Log.cs",
+              "RelativeToolTip": "WinFormsApp1\\utils\\Log.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T04:59:34.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PhoneUtil.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\utils\\PhoneUtil.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\utils\\PhoneUtil.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\utils\\PhoneUtil.cs",
+              "RelativeToolTip": "WinFormsApp1\\utils\\PhoneUtil.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAnwB4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T12:12:22.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserDBService.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Service\\IUserDBService.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Service\\IUserDBService.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Service\\IUserDBService.cs",
+              "RelativeToolTip": "WinFormsApp1\\Service\\IUserDBService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T16:54:16.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Enitity\\Entity.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Enitity\\Entity.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Enitity\\Entity.cs",
+              "RelativeToolTip": "WinFormsApp1\\Enitity\\Entity.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwBsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T08:32:27.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Service\\IUserService.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Service\\IUserService.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Service\\IUserService.cs",
+              "RelativeToolTip": "WinFormsApp1\\Service\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T08:07:39.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserDB.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Enitity\\UserDB.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Enitity\\UserDB.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Enitity\\UserDB.cs",
+              "RelativeToolTip": "WinFormsApp1\\Enitity\\UserDB.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T05:15:06.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "\u6CE8\u518C\u65E5\u5FD7.txt",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Resources\\\u6CE8\u518C\u65E5\u5FD7.txt",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Resources\\\u6CE8\u518C\u65E5\u5FD7.txt",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Resources\\\u6CE8\u518C\u65E5\u5FD7.txt",
+              "RelativeToolTip": "WinFormsApp1\\Resources\\\u6CE8\u518C\u65E5\u5FD7.txt",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAJwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-03-09T05:11:20.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\FrmLogin.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmLogin.cs",
+              "RelativeToolTip": "WinFormsApp1\\FrmLogin.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowBUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:27:55.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmLogin.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\FrmLogin.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmLogin.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "WinFormsApp1\\FrmLogin.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T12:20:36.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmRegister.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmRegister.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\FrmRegister.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmRegister.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "WinFormsApp1\\FrmRegister.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:19:26.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmLogin.Designer.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmLogin.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\FrmLogin.Designer.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmLogin.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\FrmLogin.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:48:42.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmRegister.Designer.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmRegister.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\FrmRegister.Designer.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmRegister.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\FrmRegister.Designer.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAMwIwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T11:08:21.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FrmRegister.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmRegister.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\FrmRegister.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmRegister.cs",
+              "RelativeToolTip": "WinFormsApp1\\FrmRegister.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T13:32:51.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FrmMain.Designer.cs",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmMain.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\FrmMain.Designer.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmMain.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\FrmMain.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T13:49:35.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "qqDest.csproj",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\qqDest.csproj",
+              "RelativeDocumentMoniker": "WinFormsApp1\\qqDest.csproj",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\qqDest.csproj",
+              "RelativeToolTip": "WinFormsApp1\\qqDest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T08:37:21.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FrmRegister.resx",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmRegister.resx",
+              "RelativeDocumentMoniker": "WinFormsApp1\\FrmRegister.resx",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\FrmRegister.resx",
+              "RelativeToolTip": "WinFormsApp1\\FrmRegister.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-10T11:08:22.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Resource1.resx",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Resource1.resx",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Resource1.resx",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Resource1.resx",
+              "RelativeToolTip": "WinFormsApp1\\Resource1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-09T06:14:29.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Form1.cs",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "WinFormsApp1\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T05:58:32.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CS2_\u53CD\u6050\u7CBE\u82F12_CSGO\u6E38\u620F\u56FE\u6807logo_\u7231\u7ED9\u7F51_aigei_com_64x64.ico - Icon [64x64, 32 \u4F4D, PNG]",
+              "DocumentMoniker": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Resources\\CS2_\u53CD\u6050\u7CBE\u82F12_CSGO\u6E38\u620F\u56FE\u6807logo_\u7231\u7ED9\u7F51_aigei_com_64x64.ico",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Resources\\CS2_\u53CD\u6050\u7CBE\u82F12_CSGO\u6E38\u620F\u56FE\u6807logo_\u7231\u7ED9\u7F51_aigei_com_64x64.ico",
+              "ToolTip": "F:\\Users\\Desktop\\WinForm\\6665555\\qqdest\\WinFormsApp1\\WinFormsApp1\\Resources\\CS2_\u53CD\u6050\u7CBE\u82F12_CSGO\u6E38\u620F\u56FE\u6807logo_\u7231\u7ED9\u7F51_aigei_com_64x64.ico - Icon [64x64, 32 \u4F4D, PNG]",
+              "RelativeToolTip": "WinFormsApp1\\Resources\\CS2_\u53CD\u6050\u7CBE\u82F12_CSGO\u6E38\u620F\u56FE\u6807logo_\u7231\u7ED9\u7F51_aigei_com_64x64.ico - Icon [64x64, 32 \u4F4D, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-02-09T08:06:26.227Z",
+              "EditorCaption": " - Icon [64x64, 32 \u4F4D, PNG]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
